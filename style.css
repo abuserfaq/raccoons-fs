@@ -50,3 +50,52 @@ canvas.full{position:absolute;left:0;top:0;width:100%;height:100%}
 /* v0.3.4: battle HUD decorations never block aiming; only real buttons take input */
 .bt,.bt .res,.bt .panel{pointer-events:none}.bt .btn{pointer-events:auto}
 .wslot.locked{filter:grayscale(1) brightness(.5)}.wslot.locked::after{content:'🔒';position:absolute;right:4px;top:2px;font-size:16px}
+
+
+/* 0.4.0 «Снежная артиллерия» */
+.ny-banner{display:flex;align-items:center;gap:8px;background:linear-gradient(180deg,#3a2870f2,#2B1B5Cf2);border:2px solid #7fdcff99;border-radius:14px;padding:6px 8px;box-shadow:0 4px 14px #0008,0 0 10px #7fdcff33}
+.ny-b-icon{width:28px;height:28px;border-radius:50%;background:#7fdcff33;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.ny-b-txt{flex:1;min-width:0}
+.ny-b-title{font-weight:800;font-size:12px;color:#fff;line-height:1.15;white-space:nowrap;letter-spacing:-.15px}
+.ny-b-sub{font-size:10px;color:#cfe;margin-top:1px;white-space:nowrap}
+.ny-snow{pointer-events:none}
+
+.ny-ev{position:absolute;left:12px;right:12px;top:48px;bottom:8px;z-index:4;color:#fff;display:flex;gap:16px;font-family:inherit}
+.ny-ev-left{width:430px;display:flex;flex-direction:column;min-width:0}
+.ny-ev-title{font-size:42px;font-weight:800;line-height:.92;color:#ffd23f;text-shadow:0 3px 0 #7a4a00,0 6px 12px #000a;-webkit-text-stroke:1px #3a1a00;letter-spacing:.2px;margin-top:0}
+.ny-ev-dates{font-size:13px;color:#e8e0ff;margin-top:8px;text-align:center;width:280px}
+.ny-ev-cd{font-size:14px;font-weight:800;color:#fff;margin-top:2px;text-align:center;width:280px}
+.ny-ev-prog{margin-top:10px;width:300px}
+.ny-ev-prog-lab{font-weight:800;color:#ffd23f;font-size:14px;margin-bottom:4px}
+.ny-ev-bar{width:100%;height:10px;background:#0008;border-radius:8px;overflow:hidden;border:1px solid #ffd23f66}
+.ny-ev-bar i{display:block;height:100%;background:linear-gradient(90deg,#ffd23f,#ff9a2f)}
+.ny-ev-quests{margin-top:10px;flex:1;overflow:auto;padding-right:4px;min-height:0}
+.ny-q{display:flex;align-items:center;gap:8px;background:#1a1038ee;border:1px solid #6a5aaa88;border-radius:12px;padding:8px 10px;margin-bottom:7px;min-height:56px}
+.ny-q.done{border-color:#7dff9a99;background:#14301aee}
+.ny-q-n{width:26px;font-size:18px;font-weight:800;color:#c8b8ff;text-align:center;flex-shrink:0}
+.ny-q.done .ny-q-n{color:#7dff9a}
+.ny-q-ic{width:28px;height:28px;border-radius:8px;background:#0005;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.ny-q-body{flex:1;min-width:0}
+.ny-q-name{font-size:14px;font-weight:700}
+.ny-q-bar{position:relative;height:8px;background:#0006;border-radius:6px;margin-top:5px;overflow:hidden}
+.ny-q-bar i{display:block;height:100%;background:#ffd23f}
+.ny-q-bar span{display:none}
+.ny-q-ok{color:#3dff7a;font-size:22px;font-weight:800;margin-right:4px}
+.ny-q-frac{font-size:12px;font-weight:800;color:#ffd23f;min-width:32px;text-align:right}
+.ny-ev-right{flex:1;display:flex;flex-direction:column;align-items:center;min-width:0;padding-top:8px}
+.ny-rew-h{font-weight:800;color:#ffd23f;font-size:18px;margin-bottom:6px;text-shadow:0 2px 0 #0008}
+.ny-rews{display:flex;gap:8px;justify-content:center;width:100%}
+.ny-rew{width:152px;text-align:center;background:#1a1038cc;border:1px solid #6a5aaa88;border-radius:16px;padding:4px 4px 8px}
+.ny-rew.got{border-color:#7dff9a88}
+.ny-rew-cv{width:144px;height:176px;display:block;margin:0 auto;background:transparent}
+.ny-rew-name{font-size:14px;font-weight:800;margin-top:2px}
+.ny-rew-got{height:28px;margin:6px 16px 0;font-size:12px;padding:0 8px}
+.ny-rew-lock{font-size:22px;margin-top:4px}
+.ny-play{width:86%;max-width:360px;height:48px;font-size:17px;margin-top:12px;font-weight:800}
+.ny-pass-btn{width:86%;max-width:360px;height:36px;font-size:13px;margin-top:8px}
+.ny-pass-btn.ny-pass-sale{height:auto;min-height:36px;padding:4px 10px;line-height:1.2}
+.ny-pass.got{margin-top:8px;font-size:12px;color:#7dff9a;font-weight:800}
+.ny-back{position:absolute;left:16px;bottom:10px;width:120px;height:36px;z-index:6}
+.ny-back.hidden{display:none}
+.ny-sq-badge{display:block;width:max-content;max-width:130px;margin:2px auto 0;padding:2px 8px;border-radius:8px;background:#ffd23f;color:#3a1a00;font-size:9px;font-weight:800;line-height:1.2;text-align:center}
+.ny-top .title{display:none}
